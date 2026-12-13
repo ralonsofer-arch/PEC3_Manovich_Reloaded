@@ -1,7 +1,33 @@
-**Esto es el principio**
+**PEC3 - Manovich Reloaded**
 
-Vamos a probar con una lista:
 
-1. Item1
-2. Item 2
-3. Item-3
+
+**Índice**
+
+
+
+**Planteamiento**
+
+
+
+**Caso 1: Photomath**
+
+
+
+**Caso 2: Sudowriter**
+
+
+
+**Conclusión**
+
+
+
+**Referencias**
+
+
+
+**Declaración de uso de IA**
+
+
+
+**Licencia**
