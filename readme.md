@@ -8,8 +8,8 @@
 ## **Índice**
 
 - [Planteamiento](#planteamiento)
-- [Caso 1: Photomath](#caso-1:-photomath)
-- [Caso 2: Sudowriter](#caso-2:-sudowriter)
+- [Caso 1: Photomath](#caso-1-photomath)
+- [Caso 2: Sudowriter](#caso-2-sudowriter)
 - [Conclusión](#conclusión)
 - [Referencias](#referencias)
 - [Declaración de uso de IA](#declaración-de-uso-de-ia)
