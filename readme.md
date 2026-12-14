@@ -8,11 +8,11 @@
 ## **Índice**
 
 - [Planteamiento](#Planteamiento)
-- [Caso 1: Photomath](#Caso 1: Photomath)
-- [Caso 2: Sudowriter](#Caso 2: Sudowriter)
+- [Caso 1: Photomath](#Caso-1:-Photomath)
+- [Caso 2: Sudowriter](#Caso-2:-Sudowriter)
 - [Conclusión](#Conclusión)
 - [Referencias](#Referencias)
-- [Declaración de uso de IA](#Declaración de uso de IA)
+- [Declaración de uso de IA](#Declaración-de-uso-de-IA)
 - [Licencia](#Licencia)
 
 ## **Planteamiento**
