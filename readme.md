@@ -7,13 +7,13 @@
 
 ## **Índice**
 
-- [Planteamiento](#Planteamiento)
-- [Caso 1: Photomath](#Caso-1:-Photomath)
-- [Caso 2: Sudowriter](#Caso-2:-Sudowriter)
-- [Conclusión](#Conclusión)
-- [Referencias](#Referencias)
-- [Declaración de uso de IA](#Declaración-de-uso-de-IA)
-- [Licencia](#Licencia)
+- [Planteamiento](#planteamiento)
+- [Caso 1: Photomath](#caso-1:-photomath)
+- [Caso 2: Sudowriter](#caso-2:-sudowriter)
+- [Conclusión](#conclusión)
+- [Referencias](#referencias)
+- [Declaración de uso de IA](#declaración-de-uso-de-ia)
+- [Licencia](#licencia)
 
 ## **Planteamiento**
 
