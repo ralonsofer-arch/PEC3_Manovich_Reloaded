@@ -17,19 +17,57 @@
 
 ## **Planteamiento**
 
+En *El software toma el mando*, Lev Manovich sostiene que el software va mucho más allá de ser una simple herramienta: funciona como una capa cultural que transforma los medios tradicionales y da lugar a formas híbridas.
 
+En este trabajo analizo Photomath y Sudowrite como dos ejemplos actuales para ver cómo el software cambia prácticas clásicas como aprender matemáticas o escribir relatos.
+
+Para ello, me apoyo en conceptos como la automatización, la transcodificación, la modularidad y la variabilidad, viendo cómo ambas herramientas juntan medios que antes estaban separados para crear nuevas experiencias culturales.
 
 ## **Caso 1: Photomath**
 
+**Introducción al caso**
 
+Photomath es una aplicación móvil, desarrollada por Google, que permite usar la cámara de un teléfono inteligente, para fotografiar una ecuación matemática, y mediante IA, reconoce la fórmula, y propone una solución paso a paso de la misma. Transformando así una actividad tradicionalmente asociada al papel, lápiz y calculadora a una experiencia mediada por visión artificial y software inteligente.
 
-## **Caso 2: Sudowriter**
+**Hibridación de medios**
+
+En esta manera de funcionar, hay una serie de medios implicados:
+
+- Fotografía digital.
+- Cámara del smartphone.
+- Reconocimiento visual.
+- Algoritmos matemáticos.
+- Tutor educativo.
+- Calculadora tradicional.
+
+Todos ellos forman un hibrido que consigue un resultado que se aleja de la función habitual de estos medios, la cámara deja de desempeñar una función de registro visual y pasa a actuar como una interfaz de interpretación matemática.
+No obtenemos una fotografía, obtenemos conocimiento procesado por software.
+
+**Análisis con las gafas de Manovich**
+
+Antes al estudiante resolvía el problema, pero ahora el software ejecuta parte del proceso cognitivo, no solo **automatiza** el cálculo, sino también la explicación.
+
+De una ecuación escrita en un papel, pasamos a una captura fotográfica, a una conversión a datos digitales, eso desencadena un proceso algorítmico que de desemboca en una representación visual detallada del resultado. El elemento matemático cambia de forma al entrar en el sistema informático.
+
+Esto introduce una **variabilidad** en la experiencia educativa, ya que cada alumno/usuario escanea diferentes problemas, con diferentes soluciones y diferentes recorridos de aprendizaje.
+
+Este software se establece como capa cultural, donde antes encontrábamos una relación Alumno - Profesor ahora esa capa se convierte en Alumno - Software - Conocimiento.
+
+**Reflexión y cierre**
+
+¿Que consecuencias podemos esperar de este tipo de hibridación de este caso en concreto?
+Hay varios aspectos a tener en cuenta, tanto positivos como negativos, en la parte positiva, hay menos dependencia, no necesitas de alguien que te explique como resolver la ecuación, el aprendizaje se convierte en algo autónomo, en el momento que precisas la ayuda, la tienes, no necesitas comunicarte con otra persona para que te ayude o te explique, la app lo hace, mediante su sistema de explicación paso a paso, comprendes la solución mas que solo verla o aplicarla.
+Por otra parte esa autonomía, no es totalmente real, antes dependías de una persona que te ayudara o explicara, ahora la dependencia es tecnológica, esto además tiene el riesgo añadido del acomodamiento, de dejar de poner en valor la comprensión del problema, frente al resultado del mismo, todos tenemos prisa alguna vez y esta prisa puede llevar poco a poco a eso, y también por consiguiente a delegar los procesos de razonamiento en el software, esto último es uno de los aspectos negativos o problemáticos que siempre surgen cuando se habla de IA, como en este caso hace la aplicación.
+
+## **Caso 2: Sudowriter **
 
 
 
 ## **Conclusión**
 
+Photomath no sustituye únicamente a la calculadora, sino que transforma el propio acto de aprender matemáticas al convertir el problema matemático en un objeto digital interpretable por el software.
 
+Sudowrite no automatiza completamente la escritura, sino que introduce una nueva relación de colaboración entre autor y software donde ambos participan en la construcción de la obra.
 
 ## **Referencias**
 
