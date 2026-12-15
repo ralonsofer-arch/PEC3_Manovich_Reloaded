@@ -58,8 +58,9 @@ Este software se establece como capa cultural, donde antes encontrábamos una re
 ¿Que consecuencias podemos esperar de este tipo de hibridación de este caso en concreto?
 Hay varios aspectos a tener en cuenta, tanto positivos como negativos, en la parte positiva, hay menos dependencia, no necesitas de alguien que te explique como resolver la ecuación, el aprendizaje se convierte en algo autónomo, en el momento que precisas la ayuda, la tienes, no necesitas comunicarte con otra persona para que te ayude o te explique, la app lo hace, mediante su sistema de explicación paso a paso, comprendes la solución mas que solo verla o aplicarla.
 Por otra parte esa autonomía, no es totalmente real, antes dependías de una persona que te ayudara o explicara, ahora la dependencia es tecnológica, esto además tiene el riesgo añadido del acomodamiento, de dejar de poner en valor la comprensión del problema, frente al resultado del mismo, todos tenemos prisa alguna vez y esta prisa puede llevar poco a poco a eso, y también por consiguiente a delegar los procesos de razonamiento en el software, esto último es uno de los aspectos negativos o problemáticos que siempre surgen cuando se habla de IA, como en este caso hace la aplicación.
+Photomath ejemplifica cómo el software deja de ser una simple herramienta auxiliar para convertirse en un intermediario cultural capaz de transformar la manera en que aprendemos y entendemos las matemáticas.
 
-## **Caso 2: Sudowriter **
+## **Caso 2: Sudowriter**
 
 
 
