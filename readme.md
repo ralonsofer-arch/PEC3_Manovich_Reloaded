@@ -70,13 +70,50 @@ Sudowrite representa una nueva etapa en la evolución de la escritura digital,al
 
 **Hibridación de medios**
 
+En esta suerte de proceso de creación literaria, intervienen varios elementos que se combinan:
 
+- Escritura literaria.
+- Procesador de textos.
+- Inteligencia artificial generativa.
+- Taller de escritura.
+- Asistencia editorial.
+
+Toso esto convierte a esta herramienta, no solo en un editor de textos, ni tampoco es únicamente una IA generativa, sino que es un entorno donde la escritura y la generación algorítmica se mezcla e hibridan constantemente.
+Puedes tener un texto completamente escrito, pero no te acaba de cuadrar, Sudowrite le da otra perspectiva que hace que todo encaje, una idea te da vueltas en la cabeza y no acabas de sintetizarla, la herramienta te genera una escena a partir de esa idea, un personaje que sabes que necesitas, pero no consigues saber sus motivaciones dentro de la historia, el asistente te lo diseña, te da su historia, su contexto dentro de la narración, y asi con cosas como reescritura, sinonimos, portada, ayuda en la edición, etc.
+
+**Análisis con las gafas de Manovich**
+
+Con todo lo descrito en el punto anterior, por primera vez un escritor puede **automatizar** parte de su proceso creativo, como generar escenas, diálogos, reformular textos, y desbloquear una continuación que no sabes como seguir que puedes llegar a escribir hasta 100 veces, la reescritura automática lo hace por ti, ahorrando un montón de tiempo en tu proceso de creación.
+
+La narración se fragmenta en **módulos** y cada uno de ellos se puede editar de manera independiente de los demas.
+
+- Personajes.
+- Escenarios.
+- Escenas.
+- Tramas
+- Descripciones
+
+El sistema recalibra, y ajusta lo necesarios para que después de los cambios todo tenga sentido dentro de la narración.
+La obra deja de ser un objeto fijo, y se convierte en algo **variable**, que cambia y evoluciona, generando versiones distintas, con estilos distintos y generando desarrollos narrativos tan distintos que cambie el tono o la atmosfera de la narración inicial.
+Cabe preguntarse de quien es realmente la **autoría**, del autor, de la máquina, realmente creo que esta **distribuida** entre ambos, poniendo en valor la colaboración humano-maquina, que puede ayudar a un escritor experimentado, o ayudar a novatos o estudiantes a desarrollar sus habilidades de escritura creativa.
+Así este software se convierte en un **motor cultural**, no en una herramienta que facilita la escritura únicamente, si no que interviene activamente en la construcción del relato.
+
+**Reflexión y cierre**
+
+En este caso como en el anterior, también cabe preguntarse, que cosas positivas y negativas podemos encontrar en la hibridación que propone este software.
+El mas evidente de los positivos es el apoyo creativo, como Fang et al. (2025) analizan en su articulo *Sudowrite: Co-Writing Creative Stories with*
+*Artificial Intelligence* el desarrollo de la escritura creativa es esencial para los estudiantes y es crucial proporcionarles las herramientas necesarias para desarrollar esa habilidad y para esta labor Sudowrite puede ser una herramienta de valor incalculable.
+También puede ayudar a escritores ya experimentados, cuando sufren el bloqueo del escritor, y no saben como continuar, esto les puede ayudar a que ese bloqueo desaparezca e incluso proporcionarles perspectivas nuevas sobre su relato, que no habían tenido en cuenta, y como no la reescritura, que permite generar alternativas para un párrafo o un capítulo de manera rápida y sin tener que volver a escribir otras versiones de lo mismo innumerables veces, el software lo hace automáticamente.
+En la parte negativa podríamos caer en la homogenización estilística arriesgándonos a que todo lo que escribimos se parezca, no solo lo nuestro también lo de otros autores, ya que esta herramienta nos puede generar dependencia de esos modelos entrenados con texto propios de otros autores y en vez de potenciar nuestra creatividad, contribuya a silenciarla. Y obviamente estará siempre planeando el tema de la autoría, las dudas sobre si es mas autor el software o el escritor, siempre que hay IAg implicada en la creación de contenidos ese será el elefante en la habitación del que nadie quiere hablar pero todos saben que ahí está.
+Sudowrite nos muestra cómo el software contemporáneo ha dejado de limitarse a gestionar contenidos para participar directamente en la producción cultural, difuminando los límites entre herramienta, colaborador y autor.
 
 ## **Conclusión**
 
 Photomath no sustituye únicamente a la calculadora, sino que transforma el propio acto de aprender matemáticas al convertir el problema matemático en un objeto digital interpretable por el software.
 
 Sudowrite no automatiza completamente la escritura, sino que introduce una nueva relación de colaboración entre autor y software donde ambos participan en la construcción de la obra.
+
+Ambos llevan ventajas y riesgos asociados como hemos visto, y a nosotros con nuestro criterio, nos corresponde navegar por estas aguas nuevas que nos plantea la tecnología, un panorama cultural distinto, propulsado por el software.
 
 ## **Referencias**
 
