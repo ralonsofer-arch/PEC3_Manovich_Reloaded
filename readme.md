@@ -9,7 +9,7 @@
 
 - [Planteamiento](#planteamiento)
 - [Caso 1: Photomath](#caso-1-photomath)
-- [Caso 2: Sudowriter](#caso-2-sudowriter)
+- [Caso 2: Sudowrite](#caso-2-sudowrite)
 - [Conclusión](#conclusión)
 - [Referencias](#referencias)
 - [Declaración de uso de IA](#declaración-de-uso-de-ia)
@@ -60,7 +60,15 @@ Hay varios aspectos a tener en cuenta, tanto positivos como negativos, en la par
 Por otra parte esa autonomía, no es totalmente real, antes dependías de una persona que te ayudara o explicara, ahora la dependencia es tecnológica, esto además tiene el riesgo añadido del acomodamiento, de dejar de poner en valor la comprensión del problema, frente al resultado del mismo, todos tenemos prisa alguna vez y esta prisa puede llevar poco a poco a eso, y también por consiguiente a delegar los procesos de razonamiento en el software, esto último es uno de los aspectos negativos o problemáticos que siempre surgen cuando se habla de IA, como en este caso hace la aplicación.
 Photomath ejemplifica cómo el software deja de ser una simple herramienta auxiliar para convertirse en un intermediario cultural capaz de transformar la manera en que aprendemos y entendemos las matemáticas.
 
-## **Caso 2: Sudowriter**
+## **Caso 2: Sudowrite**
+
+**Introducción al caso**
+
+Sudowrite es una herramienta de escritura asistida mediante IA, para ello usa dos modelos propios Muse y Ballad, y mas de 30 adicionales, los mas conocidos dentro del mercado, ChatGPT, Gemini, Claude, etc.
+Esta diseñada específicamente para narrativa y ficción, y ayuda al escritor a  generar ideas, descripciones, diálogos o escenas enteras.
+Sudowrite representa una nueva etapa en la evolución de la escritura digital,al integrar los procesos creativos humanos con sistemas generativos basados en inteligencia artificial.
+
+**Hibridación de medios**
 
 
 
