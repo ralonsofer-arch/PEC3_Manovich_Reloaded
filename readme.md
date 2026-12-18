@@ -31,9 +31,13 @@ Photomath es una aplicación móvil, actualmente propiedad de Google, que permit
 
 Lo interesante de esta aplicación no es únicamente su capacidad para resolver operaciones, sino cómo integra la fotografía digital, el procesamiento matemático y la explicación educativa para crear una nueva forma de interactuar con los contenidos matemáticos.
 
-![captura_photomath](D:\Onedrive - UOC\OneDrive - Universitat Oberta de Catalunya\Cultura digital\Reto 3\captura_photomath.png)
+<p align="center">
+  <img src="captura_photomath.png" alt="Interfaz de Photomath" width="500">
+  <br>
+  <em>Figura 1. Interfaz de Photomath. Fuente: Photomath.</em>
+</p>
 
-​				*Capturas de Photomath, Fuente: [Photomath 101: Get Math with Photomath](https://photomath.com/article		s/photomath-101-get-math-with-photomath/)*
+​				*Capturas de Photomath, Fuente: [Photomath 101: Get Math with Photomath](https://photomath.com/articles/photomath-101-get-math-with-photomath/)*
 
 
 
