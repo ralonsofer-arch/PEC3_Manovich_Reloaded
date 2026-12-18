@@ -85,7 +85,12 @@ Pero lo mas interesante de Sudowrite desde la perspectiva de Manovich, no es sol
 ![image-20261218184230038](C:\Users\rance\AppData\Roaming\Typora\typora-user-images\image-20261218184230038.png)
 
 ​				*Interfaz de Sudowrite. Fuente: [Sudowrite - Best AI Writing Partner for Fiction](https://sudowrite.com/)*
-
+<p align="center">
+  <img src="captura_sudowrite.png" alt="Web de Sudowrite" width="500">
+  <br>
+  <em>Figura 1. Interfaz de Sudowrite. Fuente:
+  <a href="https://sudowrite.com/">Página web de Sudowrite</a>.</em>
+</p>
 
 
 **Hibridación de medios**
