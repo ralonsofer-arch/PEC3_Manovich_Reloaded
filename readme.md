@@ -117,10 +117,41 @@ Ambos llevan ventajas y riesgos asociados como hemos visto, y a nosotros con nue
 
 ## **Referencias**
 
+**Obras de Lev Manovich**
 
+Manovich, L. (2001). *The language of new media*. MIT Press. https://manovich.net/content/04-projects/176-language-of-new-media/language.pdf
+Manovich, L. (2013). *Software takes command*. Bloomsbury Academic. https://library.oapen.org/bitstream/id/724fa136-ccc6-46db-aee1-6078d3f2f667/9781623566722.pdf
+
+**Photomath**
+
+Capinding, A. T. (2023). Revolutionizing pre-calculus education: Photomath's AI-powered mathematics tutorship. *Problems of Education in the 21st Century, 81*(6), 758-775. https://doi.org/10.33225/pec/23.81.758
+Costa, B. B., & Torres Neto, G. P. (2023). O Photomath como ferramenta de apoio no estudo da matemática. *C.Q.D. - Revista Eletrônica Paulista de Matemática, 23*(1), 345-353. https://doi.org/10.21167/cqdv23n12023345353
+Photomath. (2023, 9 de mayo). *Photomath 101: Get math with Photomath*. https://photomath.com/articles/photomath-101-get-math-with-photomath/
+Photomath. (s. f.). *Descripción general de Photomath*. Centro de Ayuda de Photomath. https://support.google.com/photomath/answer/14328660?hl=es
+
+**Sudowrite**
+
+Fang, X., Guo, K., & Ng, T. K. (2025). Sudowrite: Co-writing creative stories with artificial intelligence. *RELC Journal, 56*(3), 794-798. https://doi.org/10.1177/00336882241250109
+Rahayu, E. Y., & Andanty, F. D. (2026). Enhancing adolescent narrative writing through AI intervention: A pre-post quasi-experimental study of Sudowrite in Indonesian secondary education. *SEAQIL Journal of Language Education, 4*(2), 306-318. https://www.journal.qiteplanguage.org/index.php/sjle/article/view/99
+Sudowrite. (s. f.). *Sudowrite: Best AI writing partner for fiction*. https://sudowrite.com/
 
 ## **Declaración de uso de IA**
 
+Para la realización de esta actividad he utilizado Microsoft Copilot como herramienta de apoyo durante la fase de investigación y documentación.
 
+Su utilización se ha centrado en la búsqueda y selección de fuentes bibliográficas, la identificación de conceptos relacionados con la hibridación de medios y la elaboración de esquemas para organizar el análisis de los dos casos estudiados.
+
+También se ha utilizado como apoyo para revisar las referencias bibliográficas y aplicar correctamente las normas APA 7.
+
+Las fuentes propuestas se han contrastado con las publicaciones originales. El análisis, las reflexiones y las conclusiones del ensayo son de elaboración personal.
 
 ## **Licencia**
+
+Este trabajo, realizado para la asignatura Cultura Digital del Grado en Multimedia de la Universitat Oberta de Catalunya (UOC), se publica bajo una licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
+
+Se permite compartir, distribuir y adaptar el contenido, siempre que se reconozca la autoría original y las obras derivadas mantengan la misma licencia.
+
+Los materiales de terceros utilizados como referencia conservan sus respectivos derechos de autor.
+
+[Consultar licencia CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)
+
