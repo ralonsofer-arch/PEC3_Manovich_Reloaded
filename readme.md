@@ -31,6 +31,12 @@ Photomath es una aplicación móvil, actualmente propiedad de Google, que permit
 
 Lo interesante de esta aplicación no es únicamente su capacidad para resolver operaciones, sino cómo integra la fotografía digital, el procesamiento matemático y la explicación educativa para crear una nueva forma de interactuar con los contenidos matemáticos.
 
+![captura_photomath](D:\Onedrive - UOC\OneDrive - Universitat Oberta de Catalunya\Cultura digital\Reto 3\captura_photomath.png)
+
+​				*Capturas de Photomath, Fuente: [Photomath 101: Get Math with Photomath](https://photomath.com/article		s/photomath-101-get-math-with-photomath/)*
+
+
+
 **Hibridación de medios**
 
 En Photomath podemos reconocer diferentes medios y técnicas que se integran para generar una experiencia nueva. La fotografía digital permite capturar una expresión matemática, mientras que los sistemas de reconocimiento visual interpretan esa imagen y la convierten en información que puede ser procesada mediante algoritmos matemáticos. Finalmente, una interfaz educativa presenta el resultado acompañado de explicaciones que el usuario puede consultar.
@@ -73,6 +79,12 @@ La interpretación informática de la ecuación se traduce en una experiencia ed
 Sudowrite es una herramienta de escritura asistida mediante IA, para ello usa dos modelos propios Muse y Ballad, y mas de 30 modelos  adicionales existentes en el mercado. 
 Su funcionamiento permite al escritor desarrollar ideas, personajes, diálogos y escenas, así como modificar y ampliar textos existentes (Sudowrite, s. f.).
 Pero lo mas interesante de Sudowrite desde la perspectiva de Manovich, no es solo su capacidad para generar contenido, si no como integra la escritura, la planificación narrativa y la generación algorítmica en el mismo entorno creativo.
+
+![image-20261218184230038](C:\Users\rance\AppData\Roaming\Typora\typora-user-images\image-20261218184230038.png)
+
+​				*Interfaz de Sudowrite. Fuente: [Sudowrite - Best AI Writing Partner for Fiction](https://sudowrite.com/)*
+
+
 
 **Hibridación de medios**
 
