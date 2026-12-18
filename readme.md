@@ -27,65 +27,72 @@ Para ello, me apoyo en conceptos como la automatización, la transcodificación,
 
 **Introducción al caso**
 
-Photomath es una aplicación móvil, desarrollada por Google, que permite usar la cámara de un teléfono inteligente, para fotografiar una ecuación matemática, y mediante IA, reconoce la fórmula, y propone una solución paso a paso de la misma. Transformando así una actividad tradicionalmente asociada al papel, lápiz y calculadora a una experiencia mediada por visión artificial y software inteligente.
+Photomath es una aplicación móvil, actualmente propiedad de Google, que permite utilizar la cámara de un teléfono inteligente para capturar una ecuación matemática y, mediante sistemas de reconocimiento visual y algoritmos, identificar la expresión y ofrecer una solución explicada paso a paso (Photomath, s. f.).
+
+Lo interesante de esta aplicación no es únicamente su capacidad para resolver operaciones, sino cómo integra la fotografía digital, el procesamiento matemático y la explicación educativa para crear una nueva forma de interactuar con los contenidos matemáticos.
 
 **Hibridación de medios**
 
-En esta manera de funcionar, hay una serie de medios implicados:
+En Photomath podemos reconocer diferentes medios y técnicas que se integran para generar una experiencia nueva. La fotografía digital permite capturar una expresión matemática, mientras que los sistemas de reconocimiento visual interpretan esa imagen y la convierten en información que puede ser procesada mediante algoritmos matemáticos. Finalmente, una interfaz educativa presenta el resultado acompañado de explicaciones que el usuario puede consultar.
 
-- Fotografía digital.
-- Cámara del smartphone.
-- Reconocimiento visual.
-- Algoritmos matemáticos.
-- Tutor educativo.
-- Calculadora tradicional.
+La hibridación se produce precisamente en la integración de estas funciones. La cámara deja de ser únicamente un instrumento de captura y pasa a formar parte de una interfaz de interpretación matemática.
 
-Todos ellos forman un hibrido que consigue un resultado que se aleja de la función habitual de estos medios, la cámara deja de desempeñar una función de registro visual y pasa a actuar como una interfaz de interpretación matemática.
+Desde la perspectiva de Manovich (2013), no estaríamos ante una simple combinación multimedia, porque los diferentes elementos no aparecen uno junto a otro de manera independiente, sino que sus funciones se integran para generar una experiencia que no podría obtenerse utilizando cada uno por separado.
+
 No obtenemos una fotografía, obtenemos conocimiento procesado por software.
 
 **Análisis con las gafas de Manovich**
 
-Antes al estudiante resolvía el problema, pero ahora el software ejecuta parte del proceso cognitivo, no solo **automatiza** el cálculo, sino también la explicación.
+La manera de funcionar de Photomath refleja varios de los principios del software descritos por Manovich (2001).
 
-De una ecuación escrita en un papel, pasamos a una captura fotográfica, a una conversión a datos digitales, eso desencadena un proceso algorítmico que de desemboca en una representación visual detallada del resultado. El elemento matemático cambia de forma al entrar en el sistema informático.
+En primer lugar, encontramos la **automatización**, ya que el sistema no solo interpreta la expresión matemática capturada, sino que también ejecuta los algoritmos necesarios para resolverla y presentar los pasos de la solución (Photomath, s. f.).
 
-Esto introduce una **variabilidad** en la experiencia educativa, ya que cada alumno/usuario escanea diferentes problemas, con diferentes soluciones y diferentes recorridos de aprendizaje.
+También podemos identificar la **transcodificación**, cuando una representación visual se convierte en información matemática procesable. Esta transformación permite que los elementos de una imagen sean interpretados por el software y utilizados para generar una explicación.
 
-Este software se establece como capa cultural, donde antes encontrábamos una relación Alumno - Profesor ahora esa capa se convierte en Alumno - Software - Conocimiento.
+Otro principio presente es la **variabilidad**. La aplicación permite trabajar con diferentes expresiones matemáticas y, en determinados casos, consultar distintos métodos de resolución o explicaciones alternativas (Photomath, 2023).
+
+Sin embargo, lo más interesante desde la perspectiva de Manovich no es la presencia individual de estos principios, sino cómo actúan conjuntamente. La captura visual, el reconocimiento matemático y la explicación interactiva se integran en un mismo entorno digital.
+
+De esta forma, el software no se limita a reproducir las funciones de una calculadora o de un libro de matemáticas, sino que permite desarrollar una nueva experiencia en la que la imagen se convierte en una interfaz para interactuar con el conocimiento matemático.
 
 **Reflexión y cierre**
 
-¿Que consecuencias podemos esperar de este tipo de hibridación de este caso en concreto?
-Hay varios aspectos a tener en cuenta, tanto positivos como negativos, en la parte positiva, hay menos dependencia, no necesitas de alguien que te explique como resolver la ecuación, el aprendizaje se convierte en algo autónomo, en el momento que precisas la ayuda, la tienes, no necesitas comunicarte con otra persona para que te ayude o te explique, la app lo hace, mediante su sistema de explicación paso a paso, comprendes la solución mas que solo verla o aplicarla.
-Por otra parte esa autonomía, no es totalmente real, antes dependías de una persona que te ayudara o explicara, ahora la dependencia es tecnológica, esto además tiene el riesgo añadido del acomodamiento, de dejar de poner en valor la comprensión del problema, frente al resultado del mismo, todos tenemos prisa alguna vez y esta prisa puede llevar poco a poco a eso, y también por consiguiente a delegar los procesos de razonamiento en el software, esto último es uno de los aspectos negativos o problemáticos que siempre surgen cuando se habla de IA, como en este caso hace la aplicación.
-Photomath ejemplifica cómo el software deja de ser una simple herramienta auxiliar para convertirse en un intermediario cultural capaz de transformar la manera en que aprendemos y entendemos las matemáticas.
+Lo mas interesante de Photomath a mi entender, es que permite dar una función completamente diferente a algo tan cotidiano como una fotografía.
+La imagen pasa de ser únicamente una representación visual a ser un elemento que el software interpreta y transforma.
+
+La integración de diferentes técnicas hace de Photomath, no una simple calculadora que captura información con la cámara del móvil, sino que es una nueva forma de interacción con las matemáticas, al capturar una expresión se desencadenan procesos de reconocimiento, resolución y explicación.
+
+Aquí es donde considero que se muestra la hibridación de la que habla Manovich (2013), donde la funciones de distintos medios y técnicas se fusionan generando algo totalmente nuevo, una experiencia que va mas allá de la simple suma de sus componentes. 
+
+La interpretación informática de la ecuación se traduce en una experiencia educativa
 
 ## **Caso 2: Sudowrite**
 
 **Introducción al caso**
 
-Sudowrite es una herramienta de escritura asistida mediante IA, para ello usa dos modelos propios Muse y Ballad, y mas de 30 adicionales, los mas conocidos dentro del mercado, ChatGPT, Gemini, Claude, etc.
-Esta diseñada específicamente para narrativa y ficción, y ayuda al escritor a  generar ideas, descripciones, diálogos o escenas enteras.
-Sudowrite representa una nueva etapa en la evolución de la escritura digital,al integrar los procesos creativos humanos con sistemas generativos basados en inteligencia artificial.
+Sudowrite es una herramienta de escritura asistida mediante IA, para ello usa dos modelos propios Muse y Ballad, y mas de 30 modelos  adicionales existentes en el mercado. 
+Su funcionamiento permite al escritor desarrollar ideas, personajes, diálogos y escenas, así como modificar y ampliar textos existentes (Sudowrite, s. f.).
+Pero lo mas interesante de Sudowrite desde la perspectiva de Manovich, no es solo su capacidad para generar contenido, si no como integra la escritura, la planificación narrativa y la generación algorítmica en el mismo entorno creativo.
 
 **Hibridación de medios**
 
-En esta suerte de proceso de creación literaria, intervienen varios elementos que se combinan:
+En Sudowrite toman parte varias técnicas relacionadas con la escritura literaria, el procesamiento de textos, la generación de contenido mediante IA y la planificación narrativa 
+Todas estas funciones funcionan de manera integrada dentro de un mismo proceso con el objetivo de crear una historia. 
 
-- Escritura literaria.
-- Procesador de textos.
-- Inteligencia artificial generativa.
-- Taller de escritura.
-- Asistencia editorial.
+Puedes tener un texto completamente escrito, pero no te acaba de cuadrar, Sudowrite le da otra perspectiva que hace que todo encaje.
+Por ejemplo, tenemos un personaje definido al detalle, con sus caracteristicas, motivaciones y antecedentes. La información no solo queda almacenada en una ficha, sino que se convierte en contexto para generar nuevas escenas, desarrollar dialogos o proponer situaciones relacionadas con el personaje.
 
-Toso esto convierte a esta herramienta, no solo en un editor de textos, ni tampoco es únicamente una IA generativa, sino que es un entorno donde la escritura y la generación algorítmica se mezcla e hibridan constantemente.
-Puedes tener un texto completamente escrito, pero no te acaba de cuadrar, Sudowrite le da otra perspectiva que hace que todo encaje, una idea te da vueltas en la cabeza y no acabas de sintetizarla, la herramienta te genera una escena a partir de esa idea, un personaje que sabes que necesitas, pero no consigues saber sus motivaciones dentro de la historia, el asistente te lo diseña, te da su historia, su contexto dentro de la narración, y asi con cosas como reescritura, sinonimos, portada, ayuda en la edición, etc.
+Ahí esta la hibridación, en esa integración. Los elementos que forman la historia pasan a ser parte de un sistema con capacidad para interpretarlos y usarlos para generar nuevas propuestas narrativas.
+
+Desde la visión de Manovich (2013), podemos entender Sudowrite como un medio hibrido, donde las funciones del procesador de textos, las técnicas de escritura y la generación algorítmica de contenido se amalgaman para crear una experiencia creativa novedosa y totalmente diferente.
 
 **Análisis con las gafas de Manovich**
 
-Con todo lo descrito en el punto anterior, por primera vez un escritor puede **automatizar** parte de su proceso creativo, como generar escenas, diálogos, reformular textos, y desbloquear una continuación que no sabes como seguir que puedes llegar a escribir hasta 100 veces, la reescritura automática lo hace por ti, ahorrando un montón de tiempo en tu proceso de creación.
+Con todo lo descrito en el punto anterior, un escritor puede **automatizar** parte de su proceso creativo, como generar escenas, diálogos, reformular textos, a partir de indicaciones del propio escritor y dentro del contexto narrativo existente en ese momento.
+La **automatización** no se limita solo a operaciones técnicas, como la corrección, también interviene en la generación de contenidos basados en lo ya escrito.
+Esto permite que el software participe directamente en la construcción del relato, ampliando las posibilidades de interacción entre el escritor y su obra (Manovich, 2001; Fang et al., 2025).
 
-La narración se fragmenta en **módulos** y cada uno de ellos se puede editar de manera independiente de los demas.
+La narración se fragmenta en **módulos** y cada uno de ellos se puede editar de manera independiente de los demás.
 
 - Personajes.
 - Escenarios.
@@ -93,18 +100,23 @@ La narración se fragmenta en **módulos** y cada uno de ellos se puede editar d
 - Tramas
 - Descripciones
 
-El sistema recalibra, y ajusta lo necesarios para que después de los cambios todo tenga sentido dentro de la narración.
-La obra deja de ser un objeto fijo, y se convierte en algo **variable**, que cambia y evoluciona, generando versiones distintas, con estilos distintos y generando desarrollos narrativos tan distintos que cambie el tono o la atmosfera de la narración inicial.
-Cabe preguntarse de quien es realmente la **autoría**, del autor, de la máquina, realmente creo que esta **distribuida** entre ambos, poniendo en valor la colaboración humano-maquina, que puede ayudar a un escritor experimentado, o ayudar a novatos o estudiantes a desarrollar sus habilidades de escritura creativa.
-Así este software se convierte en un **motor cultural**, no en una herramienta que facilita la escritura únicamente, si no que interviene activamente en la construcción del relato.
+Sudowrite tiene sistemas diseñados para mantener la continuidad del relato, pero eso por si solo no garantiza la coherencia de todos los cambios que propone.
+
+Mediante herramientas como Story Bible podemos organizar estos elementos que se convierten a su vez en contexto para la generación de nuevo contenido. Por tanto, modificar un elemento narrativo, influirá en lo que proponga el sistema posteriormente.
+
+La obra deja de ser un objeto fijo, y se convierte en algo **variable**, que cambia y evoluciona, esta **variabilidad**  hace que una misma idea pueda generar distintas versiones, estilos o incluso desarrollos argumentales. No se trata solamente de escribir varias versiones de un texto, sino de incorporar la generación de alternativas como parte de la propia experiencia creativa (Manovich, 2001; Sudowrite, s. f.).
+
+Cabe preguntarse ¿de quien es realmente la **autoría**, del autor, de la máquina?.
+
+Puesto que el escritor define los personajes, establece la trama y toma las decisiones narrativas, mientras que el sistema genera propuestas que pueden modificar el desarrolo de la historia, cabria preguntarse si esta **distribuida** entre ambos, pero mas alla de determinar la **autoría** desde la perspectiva de Manovich, lo interesante seria observar como el software se integra dentro del proceso de creación cultural.
+Así este software se convierte en un **motor cultural**, no en una herramienta que facilita la escritura únicamente, si no que interviene activamente en la construcción del relato Fang et al. (2025).
 
 **Reflexión y cierre**
 
-En este caso como en el anterior, también cabe preguntarse, que cosas positivas y negativas podemos encontrar en la hibridación que propone este software.
-El mas evidente de los positivos es el apoyo creativo, como Fang et al. (2025) analizan en su articulo *Sudowrite: Co-Writing Creative Stories with*
-*Artificial Intelligence* el desarrollo de la escritura creativa es esencial para los estudiantes y es crucial proporcionarles las herramientas necesarias para desarrollar esa habilidad y para esta labor Sudowrite puede ser una herramienta de valor incalculable.
-También puede ayudar a escritores ya experimentados, cuando sufren el bloqueo del escritor, y no saben como continuar, esto les puede ayudar a que ese bloqueo desaparezca e incluso proporcionarles perspectivas nuevas sobre su relato, que no habían tenido en cuenta, y como no la reescritura, que permite generar alternativas para un párrafo o un capítulo de manera rápida y sin tener que volver a escribir otras versiones de lo mismo innumerables veces, el software lo hace automáticamente.
-En la parte negativa podríamos caer en la homogenización estilística arriesgándonos a que todo lo que escribimos se parezca, no solo lo nuestro también lo de otros autores, ya que esta herramienta nos puede generar dependencia de esos modelos entrenados con texto propios de otros autores y en vez de potenciar nuestra creatividad, contribuya a silenciarla. Y obviamente estará siempre planeando el tema de la autoría, las dudas sobre si es mas autor el software o el escritor, siempre que hay IAg implicada en la creación de contenidos ese será el elefante en la habitación del que nadie quiere hablar pero todos saben que ahí está.
+Una de las cosas que me ha parecido mas fascinante de Sudowrite es que integra en una misma experiencia, planificación, escritura, revisión y generación de contenidos, también es importante que pueda ayudar a un escritor a superar un bloqueo creativo o a reescribir decenas de versiones del mismo texto, pero para eso, ya hay otras herramientas que pueden ayudar, pero que un personaje, una escena o una idea dejen de ser elementos escritos y pasen a formar parte de un sistema que los utiliza como contexto para generar nuevas posibilidades narrativas es un verdadera revolución.
+
+Aquí es donde aparece la hibridación de la que habla Manovich (2013), ya que los diferentes medios individuales se integran para dar lugar a una experiencia creativa que no solo se limita a la suma de las funciones de las herramientas utilizadas.
+
 Sudowrite nos muestra cómo el software contemporáneo ha dejado de limitarse a gestionar contenidos para participar directamente en la producción cultural, difuminando los límites entre herramienta, colaborador y autor.
 
 ## **Conclusión**
